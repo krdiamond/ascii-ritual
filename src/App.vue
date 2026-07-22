@@ -13,7 +13,6 @@ const snowball = `
             SNOWBALL
             SNOWBALL
             SNOWBALL
-            SNOWBALL
             SNOWBAL L
             SNOWBAL  L
             SNOWBAL   L
@@ -255,6 +254,7 @@ const snowball = `
             S    NOWBALL
             S  NOWBALL
             SNOWBALL
+            
 `
 
 const scrollToBottom = async () => {
